@@ -53,11 +53,6 @@ The report includes:
 - `README.md` – Project description and overview.
 - `Dashboard_Screenshot.png` – Screenshot of the Power BI dashboard.
 
-## Power BI Report
-The complete `.pbix` file is available here:
-
-**[Open / Download Power BI Dashboard](PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE)**
-
 ## Learning Outcomes
 Through this project, I gained practical experience in:
 - Data cleaning and transformation using Power Query.
