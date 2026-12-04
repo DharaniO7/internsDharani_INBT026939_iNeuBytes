@@ -1,0 +1,37 @@
+film_title,actual_label,predicted_label,predicted_probability,actual_status,predicted_status
+Jackass Forever,1,0,0.19990460588624176,Hit,Flop
+Violent Night,1,0,0.1357026057151757,Hit,Flop
+The Menu,1,0,0.3740535774640528,Hit,Flop
+Emily the Criminal,0,0,0.2105474999982394,Flop,Flop
+Three Thousand Years of Longing,0,0,0.15229211749863852,Flop,Flop
+The Gray Man,0,0,0.39745420766828576,Flop,Flop
+Bodies Bodies Bodies,1,0,0.20261230846297298,Hit,Flop
+Nope,1,1,0.5669229100226869,Hit,Hit
+The Bob's Burgers Movie,0,0,0.2793134683382019,Flop,Flop
+The Inspection,0,0,0.15127964136568306,Flop,Flop
+The Invitation,1,0,0.3516447697653469,Hit,Flop
+Clerks III,0,0,0.17145921228368347,Flop,Flop
+Terror on the Prairie,0,0,0.19801827316001205,Flop,Flop
+American Fiction,1,0,0.2115507111306763,Hit,Flop
+Scream VI,1,0,0.4273939954652473,Hit,Flop
+The Inventor,0,0,0.14204586418838516,Flop,Flop
+Origin,0,0,0.30844201065309956,Flop,Flop
+Priscilla,0,0,0.1232463360766679,Flop,Flop
+Aquaman and the Lost Kingdom,1,0,0.23688409288401846,Hit,Flop
+Magic Mike's Last Dance,0,0,0.1567105790207828,Flop,Flop
+Monica,0,0,0.16900636681965717,Flop,Flop
+The Little Mermaid,1,1,0.6779271555182318,Hit,Hit
+Moon Garden,0,0,0.16559613555241992,Flop,Flop
+The Brutalist,1,1,0.7004096488473134,Hit,Hit
+Heretic,1,0,0.12422220317601643,Hit,Flop
+Never Let Go,0,0,0.24804745776518528,Flop,Flop
+Hundreds of Beavers,1,0,0.19455994815089764,Hit,Flop
+Nosferatu,1,0,0.3025234557865176,Hit,Flop
+Unsung Hero,1,0,0.16959712225163792,Hit,Flop
+The Book of Clarence,0,0,0.23260119080176833,Flop,Flop
+Twisters,1,0,0.2425690278068584,Hit,Flop
+IF,0,0,0.15527731351685742,Flop,Flop
+Babygirl,1,0,0.33460431546269875,Hit,Flop
+Fly Me to the Moon,0,0,0.41868604632932727,Flop,Flop
+The Ministry of Ungentlemanly Warfare,0,0,0.17959445583408293,Flop,Flop
+Bagman,0,0,0.14532754814441315,Flop,Flop

@@ -1,0 +1,37 @@
+film_title,release_year,hit_label,predicted_label,predicted_status,actual_status,hit_probability,threshold
+Jackass Forever,2022,1,0,Flop,Hit,0.20061117810447163,0.5
+Violent Night,2022,1,0,Flop,Hit,0.13477215111317165,0.5
+The Menu,2022,1,0,Flop,Hit,0.37926410931818566,0.5
+Emily the Criminal,2022,0,0,Flop,Flop,0.2054695277072525,0.5
+Three Thousand Years of Longing,2022,0,0,Flop,Flop,0.1531482705108528,0.5
+The Gray Man,2022,0,0,Flop,Flop,0.40392792201311306,0.5
+Bodies Bodies Bodies,2022,1,0,Flop,Hit,0.20164484742259497,0.5
+Nope,2022,1,1,Hit,Hit,0.5760210683181681,0.5
+The Bob's Burgers Movie,2022,0,0,Flop,Flop,0.279389255440895,0.5
+The Inspection,2022,0,0,Flop,Flop,0.15060543615793262,0.5
+The Invitation,2022,1,0,Flop,Hit,0.3537550052758658,0.5
+Clerks III,2022,0,0,Flop,Flop,0.17174309997255194,0.5
+Terror on the Prairie,2022,0,0,Flop,Flop,0.1952672236428017,0.5
+American Fiction,2023,1,0,Flop,Hit,0.21117825271088317,0.5
+Scream VI,2023,1,0,Flop,Hit,0.42926763960786773,0.5
+The Inventor,2023,0,0,Flop,Flop,0.14248617942051728,0.5
+Origin,2023,0,0,Flop,Flop,0.31041953732270877,0.5
+Priscilla,2023,0,0,Flop,Flop,0.12515703365474326,0.5
+Aquaman and the Lost Kingdom,2023,1,0,Flop,Hit,0.24029306964146968,0.5
+Magic Mike's Last Dance,2023,0,0,Flop,Flop,0.16043295880734082,0.5
+Monica,2023,0,0,Flop,Flop,0.16599505536562947,0.5
+The Little Mermaid,2023,1,1,Hit,Hit,0.6777044864488989,0.5
+Moon Garden,2023,0,0,Flop,Flop,0.15321415802825364,0.5
+The Brutalist,2024,1,1,Hit,Hit,0.6870666824567868,0.5
+Heretic,2024,1,0,Flop,Hit,0.1252330188922309,0.5
+Never Let Go,2024,0,0,Flop,Flop,0.25184537192596673,0.5
+Hundreds of Beavers,2024,1,0,Flop,Hit,0.18110045699082777,0.5
+Nosferatu,2024,1,0,Flop,Hit,0.30751757524297835,0.5
+Unsung Hero,2024,1,0,Flop,Hit,0.169106432200733,0.5
+The Book of Clarence,2024,0,0,Flop,Flop,0.2352426733245914,0.5
+Twisters,2024,1,0,Flop,Hit,0.2501153116681413,0.5
+IF,2024,0,0,Flop,Flop,0.15747899968892914,0.5
+Babygirl,2024,1,0,Flop,Hit,0.336042502338862,0.5
+Fly Me to the Moon,2024,0,0,Flop,Flop,0.42619541100980324,0.5
+The Ministry of Ungentlemanly Warfare,2024,0,0,Flop,Flop,0.1818972927384927,0.5
+Bagman,2024,0,0,Flop,Flop,0.14874703338442546,0.5

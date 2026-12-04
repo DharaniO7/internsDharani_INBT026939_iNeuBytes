@@ -1,0 +1,2 @@
+model,features,budget_included,threshold,training_samples,test_samples,accuracy,precision,recall,f1_score,balanced_accuracy,roc_auc,true_negatives,false_positives,false_negatives,true_positives
+Logistic Regression,Runtime + Year + Language + Genre,False,0.5,351,36,0.6111111111111112,1.0,0.17647058823529413,0.3,0.5882352941176471,0.7089783281733746,19,0,14,3

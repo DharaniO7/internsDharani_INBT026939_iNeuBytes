@@ -1,0 +1,2 @@
+model,threshold,training_films,test_films,accuracy,precision,recall,f1_score,balanced_accuracy,roc_auc,true_negatives,false_positives,false_negatives,true_positives
+Logistic Regression,0.45,351,36,0.6111111111111112,1.0,0.17647058823529413,0.3,0.5882352941176471,0.7120743034055728,19,0,14,3

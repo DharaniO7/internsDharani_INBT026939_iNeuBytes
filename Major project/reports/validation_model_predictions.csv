@@ -1,0 +1,237 @@
+model,film_title,actual_label,predicted_label,hit_probability
+Dummy Classifier,Yesterday,1,1,1.0
+Dummy Classifier,Angel Has Fallen,1,1,1.0
+Dummy Classifier,The Kid,0,1,1.0
+Dummy Classifier,21 Bridges,0,1,1.0
+Dummy Classifier,Doctor Sleep,0,1,1.0
+Dummy Classifier,The Queen's Corgi,0,1,1.0
+Dummy Classifier,The Lighthouse,0,1,1.0
+Dummy Classifier,After,1,1,1.0
+Dummy Classifier,Black Christmas,1,1,1.0
+Dummy Classifier,Richard Jewell,0,1,1.0
+Dummy Classifier,The Personal History of David Copperfield,0,1,1.0
+Dummy Classifier,Poms,0,1,1.0
+Dummy Classifier,Escape Room,1,1,1.0
+Dummy Classifier,Polaroid,0,1,1.0
+Dummy Classifier,Hellboy,0,1,1.0
+Dummy Classifier,Hobbs & Shaw,1,1,1.0
+Dummy Classifier,Stuber,0,1,1.0
+Dummy Classifier,Seberg,0,1,1.0
+Dummy Classifier,The Lion King,1,1,1.0
+Dummy Classifier,Breakthrough,1,1,1.0
+Dummy Classifier,Missing Link,0,1,1.0
+Dummy Classifier,The Current War,0,1,1.0
+Dummy Classifier,Motherless Brooklyn,0,1,1.0
+Dummy Classifier,Brightburn,1,1,1.0
+Dummy Classifier,Dragged Across Concrete,0,1,1.0
+Dummy Classifier,The Aeronauts,0,1,1.0
+Dummy Classifier,Annabelle Comes Home,1,1,1.0
+Dummy Classifier,Captain Marvel,1,1,1.0
+Dummy Classifier,Blinded by the Light,0,1,1.0
+Dummy Classifier,Promising Young Woman,0,1,1.0
+Dummy Classifier,Honest Thief,0,1,1.0
+Dummy Classifier,I Still Believe,0,1,1.0
+Dummy Classifier,Mulan,0,1,1.0
+Dummy Classifier,The Wretched,1,1,1.0
+Dummy Classifier,The Hunt,0,1,1.0
+Dummy Classifier,Bad Boys for Life,1,1,1.0
+Dummy Classifier,Guns Akimbo,0,1,1.0
+Dummy Classifier,Trolls World Tour,0,1,1.0
+Dummy Classifier,Love and Monsters,0,1,1.0
+Dummy Classifier,The Midnight Sky,0,1,1.0
+Dummy Classifier,The Assistant,0,1,1.0
+Dummy Classifier,Money Plane,0,1,1.0
+Dummy Classifier,Words on Bathroom Walls,0,1,1.0
+Dummy Classifier,Nine Days,0,1,1.0
+Dummy Classifier,Silk Road,0,1,1.0
+Dummy Classifier,National Champions,0,1,1.0
+Dummy Classifier,Mortal Kombat,0,1,1.0
+Dummy Classifier,Long Weekend,1,1,1.0
+Dummy Classifier,The Beta Test,0,1,1.0
+Dummy Classifier,Candyman,1,1,1.0
+Dummy Classifier,The Many Saints of Newark,0,1,1.0
+Dummy Classifier,Old Henry,0,1,1.0
+Dummy Classifier,Spencer,0,1,1.0
+Dummy Classifier,The Suicide Squad,0,1,1.0
+Dummy Classifier,Jungle Cruise,0,1,1.0
+Dummy Classifier,Red Notice,0,1,1.0
+Dummy Classifier,Heart of Champions,0,1,1.0
+Dummy Classifier,Willy's Wonderland,0,1,1.0
+Dummy Classifier,Raya and the Last Dragon,0,1,1.0
+Logistic Regression,Yesterday,1,1,0.6017394716859134
+Logistic Regression,Angel Has Fallen,1,1,0.551982960571565
+Logistic Regression,The Kid,0,0,0.3436156224599055
+Logistic Regression,21 Bridges,0,0,0.32308817664754547
+Logistic Regression,Doctor Sleep,0,1,0.6891057825320916
+Logistic Regression,The Queen's Corgi,0,1,0.5287307182072793
+Logistic Regression,The Lighthouse,0,0,0.37047894222093003
+Logistic Regression,After,1,0,0.4327772003590643
+Logistic Regression,Black Christmas,1,0,0.3636469575657655
+Logistic Regression,Richard Jewell,0,0,0.2815155233252985
+Logistic Regression,The Personal History of David Copperfield,0,0,0.3934297618086993
+Logistic Regression,Poms,0,0,0.32224561473466834
+Logistic Regression,Escape Room,1,1,0.508910397093309
+Logistic Regression,Polaroid,0,0,0.30060980053907693
+Logistic Regression,Hellboy,0,1,0.6137073840576545
+Logistic Regression,Hobbs & Shaw,1,1,0.7377383004712464
+Logistic Regression,Stuber,0,0,0.371943962857535
+Logistic Regression,Seberg,0,0,0.3636018916568433
+Logistic Regression,The Lion King,1,1,0.6642774451084136
+Logistic Regression,Breakthrough,1,0,0.39999044990794697
+Logistic Regression,Missing Link,0,0,0.42951142815640336
+Logistic Regression,The Current War,0,0,0.35464621397150103
+Logistic Regression,Motherless Brooklyn,0,0,0.4827966085702983
+Logistic Regression,Brightburn,1,1,0.5797634671474143
+Logistic Regression,Dragged Across Concrete,0,1,0.664355426850091
+Logistic Regression,The Aeronauts,0,0,0.25348896502723195
+Logistic Regression,Annabelle Comes Home,1,0,0.38603170440179674
+Logistic Regression,Captain Marvel,1,1,0.7701316262878471
+Logistic Regression,Blinded by the Light,0,1,0.501912423586181
+Logistic Regression,Promising Young Woman,0,0,0.26516009201980484
+Logistic Regression,Honest Thief,0,0,0.3035404523377368
+Logistic Regression,I Still Believe,0,0,0.19824259575571615
+Logistic Regression,Mulan,0,0,0.4943291354379577
+Logistic Regression,The Wretched,1,0,0.35010503161264894
+Logistic Regression,The Hunt,0,0,0.2866192825485933
+Logistic Regression,Bad Boys for Life,1,1,0.5586693238359502
+Logistic Regression,Guns Akimbo,0,0,0.21057726417775585
+Logistic Regression,Trolls World Tour,0,0,0.4308398798898007
+Logistic Regression,Love and Monsters,0,1,0.5016713763841292
+Logistic Regression,The Midnight Sky,0,1,0.599454724901071
+Logistic Regression,The Assistant,0,0,0.3014315509483452
+Logistic Regression,Money Plane,0,0,0.1537522260353618
+Logistic Regression,Words on Bathroom Walls,0,0,0.3281313965672076
+Logistic Regression,Nine Days,0,0,0.3894153817946873
+Logistic Regression,Silk Road,0,0,0.17302429674708394
+Logistic Regression,National Champions,0,0,0.29808523288137995
+Logistic Regression,Mortal Kombat,0,0,0.35673270542677565
+Logistic Regression,Long Weekend,1,0,0.4886198523259027
+Logistic Regression,The Beta Test,0,0,0.3392121171188151
+Logistic Regression,Candyman,1,0,0.276182945341198
+Logistic Regression,The Many Saints of Newark,0,0,0.25344295247178644
+Logistic Regression,Old Henry,0,0,0.4336273912560334
+Logistic Regression,Spencer,0,0,0.37823058111903113
+Logistic Regression,The Suicide Squad,0,0,0.4181784508362158
+Logistic Regression,Jungle Cruise,0,1,0.5885376653570058
+Logistic Regression,Red Notice,0,0,0.31616171654697545
+Logistic Regression,Heart of Champions,0,0,0.24773235752033926
+Logistic Regression,Willy's Wonderland,0,0,0.23108405710364846
+Logistic Regression,Raya and the Last Dragon,0,1,0.6652646370962692
+Random Forest,Yesterday,1,1,0.5347942270910132
+Random Forest,Angel Has Fallen,1,1,0.5051788457915158
+Random Forest,The Kid,0,0,0.4455592817711816
+Random Forest,21 Bridges,0,0,0.39001906842895967
+Random Forest,Doctor Sleep,0,1,0.5903619188006966
+Random Forest,The Queen's Corgi,0,1,0.5620242574910717
+Random Forest,The Lighthouse,0,0,0.3867282419008029
+Random Forest,After,1,0,0.4533843461435449
+Random Forest,Black Christmas,1,0,0.40922513905928326
+Random Forest,Richard Jewell,0,0,0.468527116593843
+Random Forest,The Personal History of David Copperfield,0,0,0.42349288135776075
+Random Forest,Poms,0,0,0.4239600669859076
+Random Forest,Escape Room,1,0,0.40273674951821276
+Random Forest,Polaroid,0,1,0.5118371117316886
+Random Forest,Hellboy,0,1,0.5517950964336426
+Random Forest,Hobbs & Shaw,1,1,0.7608790803700103
+Random Forest,Stuber,0,0,0.3787100224064164
+Random Forest,Seberg,0,0,0.3558620229052572
+Random Forest,The Lion King,1,1,0.6833948342458078
+Random Forest,Breakthrough,1,0,0.4014847345212264
+Random Forest,Missing Link,0,1,0.5599588287078462
+Random Forest,The Current War,0,0,0.3976238929610884
+Random Forest,Motherless Brooklyn,0,0,0.45670471445020694
+Random Forest,Brightburn,1,0,0.4749941584038256
+Random Forest,Dragged Across Concrete,0,1,0.5135957180614211
+Random Forest,The Aeronauts,0,0,0.4376416814660024
+Random Forest,Annabelle Comes Home,1,0,0.3869290199763334
+Random Forest,Captain Marvel,1,1,0.8217112306415882
+Random Forest,Blinded by the Light,0,0,0.4659674947964517
+Random Forest,Promising Young Woman,0,0,0.36498230417178
+Random Forest,Honest Thief,0,0,0.37548213458571716
+Random Forest,I Still Believe,0,0,0.39089117336452284
+Random Forest,Mulan,0,1,0.6766479891931565
+Random Forest,The Wretched,1,1,0.5007979921752718
+Random Forest,The Hunt,0,0,0.4051302737919436
+Random Forest,Bad Boys for Life,1,1,0.5857831672057454
+Random Forest,Guns Akimbo,0,0,0.36097788253444424
+Random Forest,Trolls World Tour,0,1,0.6283231696710256
+Random Forest,Love and Monsters,0,0,0.4301700606834482
+Random Forest,The Midnight Sky,0,1,0.6066456484928037
+Random Forest,The Assistant,0,1,0.5504162729684293
+Random Forest,Money Plane,0,1,0.5201401385415878
+Random Forest,Words on Bathroom Walls,0,0,0.4245933284560262
+Random Forest,Nine Days,0,0,0.43285648881482125
+Random Forest,Silk Road,0,0,0.2986649135429704
+Random Forest,National Champions,0,0,0.3916339710143019
+Random Forest,Mortal Kombat,0,0,0.47950851653362964
+Random Forest,Long Weekend,1,1,0.5388620169702315
+Random Forest,The Beta Test,0,1,0.5290423514611668
+Random Forest,Candyman,1,0,0.3992311191860602
+Random Forest,The Many Saints of Newark,0,0,0.44614788750309375
+Random Forest,Old Henry,0,0,0.45412996511153086
+Random Forest,Spencer,0,0,0.40540205760398157
+Random Forest,The Suicide Squad,0,1,0.7473151989210142
+Random Forest,Jungle Cruise,0,1,0.7389295869783502
+Random Forest,Red Notice,0,1,0.6042756004545818
+Random Forest,Heart of Champions,0,0,0.360204375778624
+Random Forest,Willy's Wonderland,0,0,0.46870378531512946
+Random Forest,Raya and the Last Dragon,0,1,0.5994902890381604
+Gradient Boosting,Yesterday,1,1,0.6134092556437105
+Gradient Boosting,Angel Has Fallen,1,1,0.5535545601247287
+Gradient Boosting,The Kid,0,0,0.3509963779352202
+Gradient Boosting,21 Bridges,0,0,0.34283833044078293
+Gradient Boosting,Doctor Sleep,0,1,0.6095913072388593
+Gradient Boosting,The Queen's Corgi,0,1,0.7195511070795213
+Gradient Boosting,The Lighthouse,0,0,0.39402692121543564
+Gradient Boosting,After,1,0,0.46227410631253685
+Gradient Boosting,Black Christmas,1,0,0.3439958733882221
+Gradient Boosting,Richard Jewell,0,0,0.46836622746645185
+Gradient Boosting,The Personal History of David Copperfield,0,0,0.44456760532590417
+Gradient Boosting,Poms,0,0,0.39877378924504536
+Gradient Boosting,Escape Room,1,0,0.37671229906528075
+Gradient Boosting,Polaroid,0,1,0.6097578420772958
+Gradient Boosting,Hellboy,0,1,0.5535545601247287
+Gradient Boosting,Hobbs & Shaw,1,1,0.8610753557891697
+Gradient Boosting,Stuber,0,0,0.31790618690098615
+Gradient Boosting,Seberg,0,0,0.2904153399126625
+Gradient Boosting,The Lion King,1,1,0.7987782408891418
+Gradient Boosting,Breakthrough,1,0,0.44456760532590417
+Gradient Boosting,Missing Link,0,1,0.5947897651894124
+Gradient Boosting,The Current War,0,0,0.4212421029944266
+Gradient Boosting,Motherless Brooklyn,0,0,0.3879628279352067
+Gradient Boosting,Brightburn,1,0,0.39497882267076506
+Gradient Boosting,Dragged Across Concrete,0,0,0.42377976254952293
+Gradient Boosting,The Aeronauts,0,0,0.3915960990342214
+Gradient Boosting,Annabelle Comes Home,1,0,0.4212421029944266
+Gradient Boosting,Captain Marvel,1,1,0.808047792159138
+Gradient Boosting,Blinded by the Light,0,1,0.5141413880437951
+Gradient Boosting,Promising Young Woman,0,0,0.40591875319684306
+Gradient Boosting,Honest Thief,0,0,0.34283833044078293
+Gradient Boosting,I Still Believe,0,0,0.31754787146286484
+Gradient Boosting,Mulan,0,1,0.8074917144280211
+Gradient Boosting,The Wretched,1,1,0.7876251423218524
+Gradient Boosting,The Hunt,0,0,0.3671867529797643
+Gradient Boosting,Bad Boys for Life,1,1,0.5619990017008176
+Gradient Boosting,Guns Akimbo,0,0,0.31790618690098615
+Gradient Boosting,Trolls World Tour,0,1,0.599268723847598
+Gradient Boosting,Love and Monsters,0,0,0.375507683265129
+Gradient Boosting,The Midnight Sky,0,1,0.6320973403967504
+Gradient Boosting,The Assistant,0,1,0.6199195097569147
+Gradient Boosting,Money Plane,0,1,0.8362869250340658
+Gradient Boosting,Words on Bathroom Walls,0,0,0.38910459561565663
+Gradient Boosting,Nine Days,0,0,0.43047816586460147
+Gradient Boosting,Silk Road,0,0,0.30022792961932043
+Gradient Boosting,National Champions,0,0,0.29921185090342134
+Gradient Boosting,Mortal Kombat,0,1,0.5018178820789139
+Gradient Boosting,Long Weekend,1,1,0.6543428956129328
+Gradient Boosting,The Beta Test,0,1,0.7876251423218524
+Gradient Boosting,Candyman,1,0,0.3671867529797643
+Gradient Boosting,The Many Saints of Newark,0,1,0.5756800219614209
+Gradient Boosting,Old Henry,0,0,0.31634761795243893
+Gradient Boosting,Spencer,0,0,0.44456760532590417
+Gradient Boosting,The Suicide Squad,0,1,0.6543032683618275
+Gradient Boosting,Jungle Cruise,0,1,0.8461852715752188
+Gradient Boosting,Red Notice,0,1,0.7558524835089617
+Gradient Boosting,Heart of Champions,0,0,0.269104382026796
+Gradient Boosting,Willy's Wonderland,0,1,0.5634832488134266
+Gradient Boosting,Raya and the Last Dragon,0,1,0.5484243472719266
